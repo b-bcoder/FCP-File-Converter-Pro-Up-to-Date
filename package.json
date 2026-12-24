@@ -33,7 +33,7 @@
     "imagetracerjs": "^1.2.6",
     "jspdf": "^4.2.1",
     "lzma-native": "^8.0.6",
-    "mammoth": "^1.2.5",
+    "mammoth": "^1.13.1",
     "openskp": "^1.11.0",
     "pdfjs-dist": "^6.5.438",
     "react": "^19.2.8",
