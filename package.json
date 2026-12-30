@@ -40,15 +40,20 @@
     "react-dom": "^19.3.0",
     "sharp": "^0.35.5",
     "three": "^0.186.1",
-    "whisper-node": "^1.1.1"
+    "whisper-node": "^1.1.1",
+    "unzipper": "^0.12.5"
   },
   "overrides": {
     "exceljs": {
-      "uuid": "^11.1.1"
+      "uuid": "^11.1.1",
+      "unzipper": "$unzipper"
     },
     "app-builder-lib": {
-      "minimatch": "^11.0.1"
-    }
+      "minimatch": "^11.0.25"
+    },
+    "minimatch": "^11.0.25",
+    "tar": "^8.2.2",
+    "unzipper": "$unzipper"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.3",
