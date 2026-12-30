@@ -63,7 +63,7 @@
     "postcss": "^8.5.29",
     "tailwindcss": "^4.3.3",
     "typescript": "~7.0.2",
-    "vite": "^8.3.5"
+    "vite": "^8.4.6"
   },
   "build": {
     "appId": "com.fcp.fileconverter",
